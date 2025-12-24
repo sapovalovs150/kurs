@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/eventsFragment">
+
+    <fragment
+        android:id="@+id/eventsFragment"
+        android:name="com.example.bus2.EventsFragment"
+        android:label="@string/nav_events"
+        tools:layout="@layout/fragment_events">
+        <action
+            android:id="@+id/action_eventsFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_eventsFragment_to_ticketsFragment"
+            app:destination="@id/ticketsFragment" />
+        <action
+            android:id="@+id/action_eventsFragment_to_seatSelectionFragment"
+            app:destination="@id/seatSelectionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/ticketsFragment"
+        android:name="com.example.bus2.TicketsFragment"
+        android:label="@string/nav_tickets"
+        tools:layout="@layout/fragment_tickets">
+        <action
+            android:id="@+id/action_ticketsFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_ticketsFragment_to_eventsFragment"
+            app:destination="@id/eventsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.example.bus2.FavoritesFragment"
+        android:label="@string/nav_favorites"
+        tools:layout="@layout/fragment_favorites">
+        <action
+            android:id="@+id/action_favoritesFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_favoritesFragment_to_seatSelectionFragment"
+            app:destination="@id/seatSelectionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.bus2.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profileFragment_to_eventsFragment"
+            app:destination="@id/eventsFragment" />
+        <action
+            android:id="@+id/action_profileFragment_to_ticketsFragment"
+            app:destination="@id/ticketsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/helpFragment"
+        android:name="com.example.bus2.HelpFragment"
+        android:label="@string/nav_help"
+        tools:layout="@layout/fragment_help" />
+
+    <!-- Фрагменты процесса покупки -->
+    <fragment
+        android:id="@+id/seatSelectionFragment"
+        android:name="com.example.bus2.SeatSelectionFragment"
+        android:label="Выбор мест"
+        tools:layout="@layout/fragment_seat_selection">
+
+        <action
+            android:id="@+id/action_seatSelectionFragment_to_paymentFragment"
+            app:destination="@id/paymentFragment" />
+
+        <argument
+            android:name="eventTitle"
+            app:argType="string" />
+        <argument
+            android:name="eventDate"
+            app:argType="string" />
+        <argument
+            android:name="eventPrice"
+            app:argType="double" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/paymentFragment"
+        android:name="com.example.bus2.PaymentFragment"
+        android:label="Оплата"
+        tools:layout="@layout/fragment_payment">
+
+        <action
+            android:id="@+id/action_paymentFragment_to_ticketsFragment"
+            app:destination="@id/ticketsFragment"
+            app:popUpTo="@id/ticketsFragment"
+            app:popUpToInclusive="true" />
+
+        <argument
+            android:name="eventTitle"
+            app:argType="string" />
+        <argument
+            android:name="eventDate"
+            app:argType="string" />
+        <argument
+            android:name="selectedSeats"
+            app:argType="string[]" />
+        <argument
+            android:name="totalPrice"
+            app:argType="double" />
+    </fragment>
+</navigation>

@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+    <!-- Закрепленный заголовок -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="@android:color/white"
+        android:elevation="4dp">
+
+        <!-- Кнопка назад -->
+        <Button
+            android:id="@+id/btnProfileBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:text="⬅️"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👤 Профиль"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <!-- Иконка редактирования профиля в правом верхнем углу -->
+        <Button
+            android:id="@+id/btnEditProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:text="✏️"
+            android:textSize="20sp" />
+
+    </RelativeLayout>
+
+    <!-- Прокручиваемый контент -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Контейнер для авторизованного пользователя -->
+            <LinearLayout
+                android:id="@+id/profileContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <!-- Информация пользователя -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:background="@drawable/section_background"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:id="@+id/tvProfileName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Иванов Иван Иванович"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvProfilePhone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="+7 (999) 123-45-67"
+                        android:textSize="14sp"
+                        android:textColor="#666666"
+                        android:layout_marginTop="8dp" />
+
+                    <!-- Email пользователя -->
+                    <TextView
+                        android:id="@+id/tvProfileEmail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📧 Email: user@example.com"
+                        android:textSize="14sp"
+                        android:textColor="#666666"
+                        android:layout_marginTop="4dp" />
+
+                    <!-- Статус аккаунта -->
+                    <TextView
+                        android:id="@+id/tvProfileStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🔵 Статус: Локальный аккаунт"
+                        android:textSize="12sp"
+                        android:textColor="#888888"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+                <!-- Блок бонусов -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:background="@drawable/section_background"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:id="@+id/tvProfileBonus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="🎁 Мои бонусы: 300"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <!-- Промокод -->
+                    <LinearLayout
+                        android:id="@+id/promoCodeContainer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="12dp"
+                        android:visibility="gone">
+
+                        <EditText
+                            android:id="@+id/etPromoCode"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:hint="Введите промокод"
+                            android:textSize="14sp"
+                            android:padding="12dp"
+                            android:background="@drawable/edittext_background"
+                            android:layout_marginEnd="8dp" />
+
+                        <Button
+                            android:id="@+id/btnApplyPromo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Применить"
+                            android:textSize="14sp"
+                            android:paddingHorizontal="16dp"
+                            android:background="@drawable/tab_button_background" />
+
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/btnShowPromo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Есть промокод?"
+                        android:textSize="14sp"
+                        style="@style/Widget.AppCompat.Button.Borderless"
+                        android:textColor="@color/holo_blue_light"
+                        android:layout_marginTop="8dp" />
+
+                    <!-- Кнопки бонусов -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="12dp">
+
+                        <Button
+                            android:id="@+id/btnBonusBurn"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="🔥 Когда сгорят?"
+                            android:textSize="14sp"
+                            style="@style/Widget.AppCompat.Button.Borderless"
+                            android:textColor="@color/holo_blue_light"
+                            android:layout_marginEnd="4dp" />
+
+                        <Button
+                            android:id="@+id/btnBonusEarn"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="💰 Как накопить?"
+                            android:textSize="14sp"
+                            style="@style/Widget.AppCompat.Button.Borderless"
+                            android:textColor="@color/holo_blue_light"
+                            android:layout_marginStart="4dp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Статус Supabase -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:background="@drawable/section_background"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="🔐 Статус системы"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp" />
+
+                    <TextView
+                        android:id="@+id/tvSupabaseStatus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Статус: Проверка..."
+                        android:textSize="14sp"
+                        android:padding="12dp"
+                        android:background="#f8f9fa"
+                        android:textColor="#666666"
+                        android:gravity="center"
+                        android:clickable="true"
+                        android:focusable="true" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ℹ️ Нажмите для подробной информации"
+                        android:textSize="12sp"
+                        android:textColor="#888888"
+                        android:gravity="center"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+                <!-- Секция настроек -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/section_background"
+                    android:layout_marginBottom="16dp">
+
+                    <!-- Заголовок настроек -->
+                    <LinearLayout
+                        android:id="@+id/settingsHeader"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="16dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="⚙️ Настройки"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvSettingsArrow"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="▼"
+                            android:textSize="14sp"
+                            android:textColor="#666666" />
+
+                    </LinearLayout>
+
+                    <!-- Контент настроек -->
+                    <LinearLayout
+                        android:id="@+id/settingsContent"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:visibility="gone">
+
+                        <!-- Язык приложения -->
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="🌐 Язык приложения"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="16dp">
+
+                            <Button
+                                android:id="@+id/btnLangRussian"
+                                android:layout_width="0dp"
+                                android:layout_height="36dp"
+                                android:layout_weight="1"
+                                android:text="Русский"
+                                android:textSize="14sp"
+                                android:layout_marginEnd="8dp"
+                                android:background="@drawable/tab_button_background" />
+
+                            <Button
+                                android:id="@+id/btnLangEnglish"
+                                android:layout_width="0dp"
+                                android:layout_height="36dp"
+                                android:layout_weight="1"
+                                android:text="English"
+                                android:textSize="14sp"
+                                android:layout_marginStart="8dp"
+                                android:background="@drawable/tab_button_background" />
+
+                        </LinearLayout>
+
+                        <!-- Тема приложения -->
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="🎨 Тема приложения"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="16dp">
+
+                            <Button
+                                android:id="@+id/btnThemeLight"
+                                android:layout_width="0dp"
+                                android:layout_height="36dp"
+                                android:layout_weight="1"
+                                android:text="Светлая"
+                                android:textSize="14sp"
+                                android:layout_marginEnd="8dp"
+                                android:background="@drawable/tab_button_background" />
+
+                            <Button
+                                android:id="@+id/btnThemeDark"
+                                android:layout_width="0dp"
+                                android:layout_height="36dp"
+                                android:layout_weight="1"
+                                android:text="Темная"
+                                android:textSize="14sp"
+                                android:layout_marginStart="8dp"
+                                android:background="@drawable/tab_button_background" />
+
+                        </LinearLayout>
+
+                        <!-- Уведомления -->
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="🔔 Уведомления о поездках"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp" />
+
+                        <Button
+                            android:id="@+id/btnNotificationTime"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Выберите время"
+                            android:textSize="14sp"
+                            style="@style/Widget.AppCompat.Button.Borderless"
+                            android:textColor="@color/holo_blue_light" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Секция лояльности -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/section_background"
+                    android:layout_marginBottom="16dp">
+
+                    <!-- Заголовок лояльности -->
+                    <LinearLayout
+                        android:id="@+id/loyaltyHeader"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="16dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="🏆 Программа лояльности"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvLoyaltyArrow"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="▼"
+                            android:textSize="14sp"
+                            android:textColor="#666666" />
+
+                    </LinearLayout>
+
+                    <!-- Контент лояльности -->
+                    <LinearLayout
+                        android:id="@+id/loyaltyContent"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:visibility="gone">
+
+                        <Button
+                            android:id="@+id/btnLoyaltyInfo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Подробнее об условиях и правилах"
+                            android:textSize="14sp"
+                            style="@style/Widget.AppCompat.Button.Borderless"
+                            android:textColor="@color/holo_blue_light" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Управление аккаунтом -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:background="@drawable/section_background"
+                    android:layout_marginBottom="16dp">
+
+                    <Button
+                        android:id="@+id/btnProfileLogout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="🚪 Выйти из аккаунта"
+                        android:textSize="16sp"
+                        style="@style/Widget.AppCompat.Button.Borderless"
+                        android:textColor="@color/holo_red_light"
+                        android:textAlignment="textStart"
+                        android:gravity="start" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Контейнер для гостя -->
+            <LinearLayout
+                android:id="@+id/guestContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="40dp"
+                android:background="@drawable/section_background"
+                android:visibility="gone"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Чтобы продолжить, войдите в аккаунт"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:textColor="#666666"
+                    android:padding="20dp" />
+
+                <!-- Упрощенная кнопка входа -->
+                <Button
+                    android:id="@+id/btnProfileAuth"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🔐 Войти / Зарегистрироваться"
+                    android:textSize="16sp"
+                    android:paddingVertical="16dp"
+                    android:background="@drawable/tab_button_background"
+                    android:textStyle="bold"
+                    android:layout_marginTop="16dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

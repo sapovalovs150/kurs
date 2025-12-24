@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Event Tickets</string>
+    <string name="events_title">Бронирование билетов на мероприятия</string>
+    <string name="category_hint">Концерт, театр, кино, выставка...</string>
+    <string name="venue_hint">Название площадки или адрес</string>
+    <string name="date_hint">Выберите дату мероприятия</string>
+    <string name="search_events">Поиск мероприятий</string>
+    <string name="no_events">Нет доступных мероприятий</string>
+
+    <!-- Новые строки -->
+    <string name="my_event_tickets">Мои билеты на мероприятия</string>
+    <string name="event_title">Название мероприятия</string>
+    <string name="event_category">Категория</string>
+    <string name="event_venue">Место проведения</string>
+    <string name="event_date">Дата</string>
+    <string name="event_price">Цена</string>
+    <string name="book_event">Забронировать</string>
+    <string name="cancel_ticket">Отменить</string>
+    <string name="nav_events">Мероприятия</string>
+    <string name="nav_tickets">Мои билеты</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="nav_help">Помощь</string>
+
+    <!-- Строки для профиля -->
+    <string name="profile_title">Профиль</string>
+    <string name="guest_message">Чтобы продолжить, войдите в аккаунт</string>
+    <string name="login_register_button">Войти / Зарегистрироваться</string>
+    <string name="full_name">ФИО</string>
+    <string name="email">Email</string>
+    <string name="phone">Телефон</string>
+    <string name="username">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="login_button">Войти</string>
+    <string name="have_account">Уже есть аккаунт? Войти</string>
+    <string name="no_account">Нет аккаунта? Зарегистрироваться</string>
+    <string name="logout">Выйти</string>
+
+    <!-- Новые строки для расширенной авторизации -->
+    <string name="change_password">Сменить пароль</string>
+    <string name="forgot_password">Восстановить пароль</string>
+    <string name="old_password">Текущий пароль</string>
+    <string name="new_password">Новый пароль</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="password_mismatch">Пароли не совпадают</string>
+    <string name="password_too_short">Пароль должен содержать минимум 6 символов</string>
+    <string name="logout_confirmation">Вы уверены, что хотите выйти?</string>
+    <string name="cancel">Отмена</string>
+    <string name="reset_password">Восстановить пароль</string>
+    <string name="enter_email">Введите email, указанный при регистрации</string>
+    <string name="invalid_email">Введите корректный email</string>
+    <string name="all_fields_required">Все поля обязательны для заполнения</string>
+    <string name="registration_success">Регистрация успешна!</string>
+    <string name="login_success">Вход выполнен!</string>
+    <string name="logout_success">Выход выполнен</string>
+    <string name="password_change_success">Пароль успешно изменен</string>
+    <string name="recovery_email_sent">Инструкции по восстановлению отправлены на email</string>
+    <string name="event_time">Время</string>
+    <string name="time_24_hours_reminder">До мероприятия \"%s\" осталось 24 часа! Начало в %s</string>
+    <string name="time_1_hour_reminder">До мероприятия \"%s\" остался 1 час! Начало в %s</string>
+    <string name="time_15_minutes_reminder">До мероприятия \"%s\" осталось 15 минут! Начало в %s</string>
+    <string name="active_tickets">Активные билеты</string>
+    <string name="past_tickets">Прошедшие мероприятия</string>
+    <string name="event_starts_soon">Мероприятие скоро начнется!</string>
+
+    <!-- Уведомления -->
+    <string name="notification_channel_name">🔔 Уведомления о мероприятиях</string>
+    <string name="notification_channel_description">Уведомления о покупке билетов, напоминаниях и изменениях мероприятий</string>
+    <string name="event_reminder_title">🔔 Напоминание о мероприятии</string>
+    <string name="ticket_purchased_title">🔔 Билеты приобретены!</string>
+    <string name="event_updated_title">🔔 Изменение мероприятия</string>
+    <string name="event_cancelled_title">🔔 Мероприятие отменено</string>
+    <string name="system_notification_title">🔔 Системное уведомление</string>
+    <string name="view_event">Посмотреть мероприятие</string>
+    <string name="my_tickets">Мои билеты</string>
+    <string name="notifications">Уведомления</string>
+    <string name="notification_settings">Настройки уведомлений</string>
+    <string name="enable_notifications">Включить уведомления</string>
+    <string name="event_reminders">Напоминания о мероприятиях</string>
+    <string name="purchase_confirmations">Подтверждения покупок</string>
+    <string name="event_updates">Обновления мероприятий</string>
+    <string name="promotional_notifications">Рекламные уведомления</string>
+    <string name="notification_history">История уведомлений</string>
+    <string name="clear_all_notifications">Очистить все уведомления</string>
+    <string name="no_notifications">Нет уведомлений</string>
+    <string name="mark_all_as_read">Отметить все как прочитанные</string>
+    <string name="unread_notifications">Непрочитанные уведомления</string>
+    <string name="notification_event_reminder">Напоминание: завтра мероприятие \"%s\"</string>
+    <string name="notification_ticket_purchased">Вы приобрели билеты на \"%s\". Места: %s</string>
+    <string name="notification_event_updated">Мероприятие \"%s\" было изменено</string>
+    <string name="notification_event_cancelled">Мероприятие \"%s\" отменено</string>
+    <string name="notification_system_message">%s</string>
+
+    <!-- Действия уведомлений -->
+    <string name="action_view_event">Посмотреть</string>
+    <string name="action_view_tickets">Билеты</string>
+    <string name="action_dismiss">Отклонить</string>
+
+    <!-- Сообщения уведомлений -->
+    <string name="reminder_24_hours">До мероприятия \"%s\" осталось 24 часа</string>
+    <string name="reminder_1_hour">До мероприятия \"%s\" остался 1 час</string>
+    <string name="purchase_success">Покупка завершена успешно! Билеты на \"%s\"</string>
+    <string name="event_changes">В мероприятие \"%s\" внесены изменения: %s</string>
+    <string name="cancellation_notice">Мероприятие \"%s\" отменено. Свяжитесь с поддержкой для возврата средств.</string>
+
+    <!-- Настройки -->
+    <string name="settings">Настройки</string>
+    <string name="notifications_enabled">Уведомления включены</string>
+    <string name="notifications_disabled">Уведомления выключены</string>
+    <string name="sound">Звук</string>
+    <string name="vibration">Вибрация</string>
+    <string name="led_light">Светодиод</string>
+    <string name="priority">Приоритет</string>
+    <string name="priority_high">Высокий</string>
+    <string name="priority_normal">Обычный</string>
+    <string name="priority_low">Низкий</string>
+
+    <!-- Помощь и поддержка -->
+    <string name="help_and_support">Помощь и поддержка</string>
+    <string name="contact_support">Связаться с поддержкой</string>
+    <string name="faq">Часто задаваемые вопросы</string>
+    <string name="about_app">О приложении</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+    <string name="terms_of_service">Условия использования</string>
+
+    <!-- Общие -->
+    <string name="ok">OK</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="confirm">Подтвердить</string>
+    <string name="continue_text">Продолжить</string>
+    <string name="back">Назад</string>
+    <string name="next">Далее</string>
+    <string name="finish">Завершить</string>
+    <string name="loading">Загрузка...</string>
+    <string name="error">Ошибка</string>
+    <string name="success">Успешно</string>
+    <string name="warning">Предупреждение</string>
+    <string name="info">Информация</string>
+
+    <!-- Добавленные строки для уведомлений -->
+    <string name="notification_frequency">Частота уведомлений</string>
+    <string name="reminder_12_hours">За 12 часов</string>
+    <string name="reminder_6_hours">За 6 часов</string>
+    <string name="reminder_3_hours">За 3 часа</string>
+    <string name="reminder_30_minutes">За 30 минут</string>
+    <string name="reminder_15_minutes">За 15 минут</string>
+    <string name="enable_reminders">Включить напоминания</string>
+    <string name="custom_reminder">Настроить напоминания</string>
+
+    <!-- Новые строки для диалогов -->
+    <string name="all_notifications">Все уведомления</string>
+    <string name="save_settings">Сохранить настройки</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="quick_login">Быстрый вход</string>
+    <string name="notification_preferences">Настройки напоминаний</string>
+    <string name="manage_notifications">Управление уведомлениями</string>
+
+    <string name="edit_profile">Редактировать профиль</string>
+    <string name="my_bonuses">Мои бонусы: %d</string>
+    <string name="have_promo_code">Есть промокод?</string>
+    <string name="when_burn">Когда сгорят?</string>
+    <string name="how_to_earn">Как накопить?</string>
+    <string name="loyalty_program">Программа лояльности и скидки</string>
+    <string name="loyalty_details">Подробнее о условиях и правилах</string>
+    <string name="switch_account">Сменить аккаунт</string>
+    <string name="edit_profile_title">Редактирование профиля</string>
+    <string name="no_middle_name">Нет отчества</string>
+    <string name="enter_date_hint">Введите дату (дд.мм.гггг)</string>
+    <string name="enter_phone_hint">Введите номер телефона</string>
+    <string name="enter_email_hint">Введите email</string>
+    <string name="show_passport_data">Показать паспортные данные</string>
+</resources>
